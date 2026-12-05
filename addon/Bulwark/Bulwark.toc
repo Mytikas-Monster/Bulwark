@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: |cffc79c6eBulwark|r
+## Notes: Protection warrior gear check and per-fight grade against best-in-slot.
+## Version: 1.0.0
+## Author: Laymer
+## SavedVariables: BulwarkDB
+## AddonCompartmentFunc: Bulwark_Toggle
+
+Data.lua
+Model.lua
+Grade.lua
+UI.lua
+Track.lua

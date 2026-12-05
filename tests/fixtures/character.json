@@ -1,0 +1,310 @@
+{
+ "name": "Laymer Migii",
+ "level": 54,
+ "race": "Human",
+ "className": "Warrior",
+ "region": "us",
+ "ruleset": "pvp",
+ "updated": "2026-12-05T19:12:01Z",
+ "base": {
+  "str": 106,
+  "agi": 72,
+  "sta": 98
+ },
+ "sheet": {
+  "str": 207,
+  "agi": 95,
+  "sta": 263,
+  "health": 4964,
+  "armor": 5580,
+  "ap": 556,
+  "crit": 11.218999
+ },
+ "talents": {
+  "Cruelty": 5,
+  "Unbridled Wrath": 5,
+  "Enrage": 2,
+  "Shield Specialization": 5,
+  "Anticipation": 1,
+  "Improved Revenge": 3,
+  "Improved Thunder Clap": 3,
+  "Last Stand": 1,
+  "Master of Defense": 2,
+  "Defiance": 3,
+  "Improved Sunder Armor": 2,
+  "Vanguard": 1,
+  "Improved Shield Wall": 2,
+  "Concussion Blow": 1,
+  "Focused Rage": 3,
+  "Bastion": 5,
+  "Shield Slam": 1
+ },
+ "gear": {
+  "back": {
+   "id": 14313,
+   "n": "Celestial Cape of the Champion",
+   "q": "UNCOMMON",
+   "s": {
+    "armor": 35,
+    "str": 5,
+    "sta": 9,
+    "def": 3
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "chest": {
+   "id": 13067,
+   "n": "Hydralick Armor",
+   "q": "RARE",
+   "s": {
+    "armor": 567,
+    "agi": 8,
+    "str": 13,
+    "sta": 20
+   },
+   "ench": {
+    "s": {
+     "sta": 5,
+     "barmor": 40
+    },
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "feet": {
+   "id": 14549,
+   "n": "Boots of Avoidance",
+   "q": "EPIC",
+   "s": {
+    "armor": 360,
+    "str": 6,
+    "sta": 11,
+    "dodgeR": 18
+   },
+   "ench": {
+    "s": {
+     "sta": 5,
+     "barmor": 40
+    },
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "hands": {
+   "id": 13071,
+   "n": "Plated Fist of Hakoo",
+   "q": "RARE",
+   "s": {
+    "armor": 300,
+    "agi": 10,
+    "str": 10,
+    "sta": 10
+   },
+   "ench": {
+    "s": {
+     "sta": 5,
+     "barmor": 40
+    },
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "head": {
+   "id": 17734,
+   "n": "Helm of the Mountain",
+   "q": "RARE",
+   "s": {
+    "armor": 453,
+    "sta": 3,
+    "def": 7,
+    "barmor": 230
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "finger1": {
+   "id": 12002,
+   "n": "Marble Circle of the Champion",
+   "q": "UNCOMMON",
+   "s": {
+    "str": 5,
+    "sta": 9,
+    "def": 3
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "trinket1": {
+   "id": 1713,
+   "n": "Ankh of Life",
+   "q": "RARE",
+   "s": {},
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "legs": {
+   "id": 10244,
+   "n": "Heavy Lamellar Leggings of the Champion",
+   "q": "UNCOMMON",
+   "s": {
+    "armor": 451,
+    "str": 9,
+    "sta": 17,
+    "def": 5
+   },
+   "ench": {
+    "s": {
+     "sta": 5,
+     "barmor": 40
+    },
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "neck": {
+   "id": 12023,
+   "n": "Tellurium Necklace of the Bear",
+   "q": "UNCOMMON",
+   "s": {
+    "str": 7,
+    "sta": 7
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "oh": {
+   "id": 1979,
+   "n": "Wall of the Dead",
+   "q": "EPIC",
+   "s": {
+    "armor": 1937,
+    "str": 11,
+    "sta": 15
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "ranged": {
+   "id": 15323,
+   "n": "Percussion Shotgun of the Bear",
+   "q": "UNCOMMON",
+   "s": {
+    "str": 5,
+    "sta": 5
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   },
+   "min": 37,
+   "max": 70,
+   "speed": 2.3
+  },
+  "finger2": {
+   "id": 12012,
+   "n": "Marsh Ring of the Bear",
+   "q": "UNCOMMON",
+   "s": {
+    "str": 7,
+    "sta": 7
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "trinket2": {
+   "id": 17774,
+   "n": "Mark of the Chosen",
+   "q": "UNCOMMON",
+   "s": {},
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "shoulder": {
+   "id": 14929,
+   "n": "Lofty Shoulder Pads of the Champion",
+   "q": "UNCOMMON",
+   "s": {
+    "armor": 387,
+    "str": 7,
+    "sta": 12,
+    "def": 4
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "waist": {
+   "id": 12424,
+   "n": "Imperial Plate Belt",
+   "q": "UNCOMMON",
+   "s": {
+    "armor": 285,
+    "str": 12,
+    "sta": 11
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  },
+  "mh": {
+   "id": 810,
+   "n": "Hammer of the Northern Wind",
+   "q": "EPIC",
+   "s": {},
+   "ench": {
+    "s": {},
+    "weapon": 8,
+    "crusader": true
+   },
+   "min": 58,
+   "max": 108,
+   "speed": 2.1
+  },
+  "wrist": {
+   "id": 10171,
+   "n": "Templar Bracers of the Beast",
+   "q": "UNCOMMON",
+   "s": {
+    "armor": 225,
+    "agi": 5,
+    "str": 4,
+    "sta": 9
+   },
+   "ench": {
+    "s": {},
+    "weapon": 0,
+    "crusader": false
+   }
+  }
+ }
+}

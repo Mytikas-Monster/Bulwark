@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bulwark</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>Bulwark</h1><p id="who">Loading…</p></div>
+  <nav>
+    <a class="btn" href="https://github.com/Mytikas-Monster/Bulwark/actions/workflows/pages.yml" target="_blank" rel="noopener" title="Opens GitHub: click Run workflow">Refresh from armory</a>
+    <a class="btn primary" href="Bulwark.zip" download>Download addon</a>
+  </nav>
+</header>
+<main>
+  <section class="controls">
+    <fieldset><legend>Level</legend><div class="row"><button data-level="-1" aria-label="Lower level">−</button><output id="level"></output><button data-level="1" aria-label="Higher level">+</button></div></fieldset>
+    <fieldset><legend>Enemies</legend><div class="row" id="enemies"></div></fieldset>
+    <fieldset><legend>Enemy level</legend><div class="row" id="offset"></div></fieldset>
+    <fieldset><legend>Enemy type</legend><div class="row" id="elite"></div></fieldset>
+    <fieldset><legend>Item sources</legend><div class="row" id="pool"></div></fieldset>
+    <fieldset class="weights"><legend>What matters</legend><div id="weights"></div></fieldset>
+  </section>
+  <section class="cards" id="cards" aria-live="polite"></section>
+  <section>
+    <div class="row between"><h2>Gear</h2><button id="reset" hidden>Back to my gear</button></div>
+    <p class="hint">Click a slot to see ranked options. Click an option to try it.</p>
+    <ul id="slots"></ul>
+  </section>
+  <footer>
+    <p>Estimates from an expected-value model, not a full combat simulation. Enemy hit strength is assumed, set bonuses and most on-use effects are not modeled, and in-game results will differ. Drop sources come from game data and may be incomplete.</p>
+    <p>Game data and formulas: <a href="https://github.com/wowsims/forever">wowsims/forever</a> (MIT).</p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
